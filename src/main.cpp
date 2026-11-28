@@ -1,6 +1,6 @@
 #include <iostream>
 #include <string>
-#include "work_with_3strings.h"
+#include "../src/work_with_3strings.h"
 int main()
 {
     bool program_is_running{1};
