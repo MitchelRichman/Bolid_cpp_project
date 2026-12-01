@@ -1,0 +1,17 @@
+{
+    "configurations": [
+        {
+           "name": "Debug (CMake)",
+            "type": "cppvsdbg",
+            "request": "launch",
+            "program": "${workspaceFolder}/build/Debug/Bolid_cpp_project.exe", //куда exe создавать
+            "args": [],
+            "stopAtEntry": false,
+            "cwd": "${workspaceFolder}",
+            "environment": [],
+            "console": "integratedTerminal",
+            "preLaunchTask": "CMake: build" //перед запускать запустить сборку cmake
+        }
+    ],
+    "version": "2.0.0"
+}
