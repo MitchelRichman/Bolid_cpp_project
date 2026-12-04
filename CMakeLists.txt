@@ -4,7 +4,7 @@ cmake_minimum_required(VERSION 3.10)
 
 
 project(Bolid_cpp_project LANGUAGES CXX)
-
-
-
+if(MSVC)
+    add_compile_options(/utf-8)
+endif()
 add_executable(Bolid_cpp_project src/main.cpp src/work_with_3strings.cpp)

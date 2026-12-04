@@ -1,9 +1,29 @@
 #include <iostream>
 #include <string>
 #include "../src/work_with_3strings.h"
-int main()
+
+#if defined(_WIN32)
+#include <Windows.h>
+#endif
+
+int main(int argc, char* argv[])
 {
+    #if defined(_WIN32)
+        SetConsoleOutputCP(CP_UTF8);//вывод консоли в utf8
+        SetConsoleCP(CP_UTF8);//ввод в utf8
+    #endif
+
+
+    setlocale(LC_ALL, "");
+    if (argc != 4) {
+    std::cerr << "usage: " << argv[0] << " <путь к файлу с ссылками> <путь к папке, в которую загружать> <кол-во файлов>\n";
+              //<< "  example: " << argv[0] << " Bolid_cpp_project путь путь цифра\n";
+    return 1;
+    }else{
+        std::cerr << "all good with arg" << "\n";
+    }
     bool program_is_running{1};
+    
     while(program_is_running)
     {    //std::cout << "Hello world!";
         work_with_3strings();
