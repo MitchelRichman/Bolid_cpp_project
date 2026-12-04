@@ -3,7 +3,7 @@ cmake_minimum_required(VERSION 3.10)
 
 
 
-project(Bolid_cpp_project LANGUAGES CCX)
+project(Bolid_cpp_project LANGUAGES CXX)
 
 
 

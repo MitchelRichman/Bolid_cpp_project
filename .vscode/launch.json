@@ -1,17 +1,21 @@
 {
+     
     "configurations": [
+        //файл конфигурации для vscode для запуска на f5
         {
-           "name": "Debug (CMake)",
-            "type": "cppvsdbg",
+            "name": "Debug (CMake)",//что отображается при конфигурации - имя
+            "type": "cppvsdbg",//тип отладчика vsdebugger для винды и mvsc
             "request": "launch",
-            "program": "${workspaceFolder}/build/Debug/Bolid_cpp_project.exe", //куда exe создавать
-            "args": [],
-            "stopAtEntry": false,
-            "cwd": "${workspaceFolder}",
-            "environment": [],
-            "console": "integratedTerminal",
+            //запустить программу и запуститься, в целом для запуска нужно, вар attach, чтоб присоед к др процессу
+            "program": "${workspaceFolder}/build/Debug/Bolid_cpp_project.exe", //куда exe создавать, в add_executable там тоже название быть должно
+            "args": [],//аргументы сюда пихаются, можно будет сюда запихать для тестов потом то, что как раз нужно 3 строки в теории
+            "stopAtEntry": false,//отладка, куда и где остановиться, по стандарту true сразу после мейна 1 строка
+            "cwd": "${workspaceFolder}",//Current Working Directory (Текущая рабочая директория).
+            "environment": [],// для проверки и вставки паролей для проверки, не в коде
+            "console": "integratedTerminal",//для вывода в терминал с вводом и выводом,internal и external есть
             "preLaunchTask": "CMake: build" //перед запускать запустить сборку cmake
         }
     ],
-    "version": "2.0.0"
+    "version": "0.2.0"
+   
 }
