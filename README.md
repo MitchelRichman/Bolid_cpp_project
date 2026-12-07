@@ -40,13 +40,13 @@ cmake -G "Visual Studio 17 2022" ..
 cmake --build . --config Release
 ```
 ▶️ Запуск
-bash
+```bash
 ./Bold_cpp_project <путь_к_файлу_с_URL> <путь_к_каталогу_сохранения> <число_потоков>
 Пример:
 
 bash
 ./Bold_cpp_project urls.txt ./downloads 4
-
+```
 Параметры
 #	Параметр	Описание
 1	urls.txt	Путь к файлу со списком URL (UTF-8, по одному на строку, CRLF или LF)
