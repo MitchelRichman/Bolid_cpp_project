@@ -2,7 +2,7 @@
 #include <thread>
 #include <iostream>
 #include <string>
-#include "../include/work_with_3strings.hpp"
+#include "work_with_3strings.hpp"
 
 #if defined(_WIN32)
 #include <Windows.h>

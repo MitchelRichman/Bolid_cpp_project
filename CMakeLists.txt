@@ -7,4 +7,8 @@ project(Bolid_cpp_project LANGUAGES CXX)
 if(MSVC)
     add_compile_options(/utf-8)
 endif()
-add_executable(Bolid_cpp_project src/main.cpp src/work_with_3strings.cpp)
+add_executable(Bolid_cpp_project 
+    src/main.cpp 
+    src/work_with_3strings.cpp
+)
+target_include_directories(Bolid_cpp_project PRIVATE include)
