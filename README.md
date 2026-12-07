@@ -21,7 +21,7 @@
   - Windows: MSVC (поддерживающий C++17)
 - **CMake**: 3.10 или выше
 - **Библиотеки**:
-  - [OpenSSL](https://www.openssl.org/) — версия [TODO] — для HTTPS (без валидации сертификата)
+  - [OpenSSL](https://www.openssl.org/) — версия `[укажи версию]` — для HTTPS (без валидации сертификата)
   - `libcurl` **не используется** (запрещён условиями задания)
 
 ## 🚀 Сборка
@@ -32,21 +32,18 @@
 mkdir build && cd build
 cmake ..
 cmake --build .
-
 Windows (MSVC)
 bash
 mkdir build && cd build
 cmake -G "Visual Studio 17 2022" ..
 cmake --build . --config Release
-```
 ▶️ Запуск
-```bash
+bash
 ./Bold_cpp_project <путь_к_файлу_с_URL> <путь_к_каталогу_сохранения> <число_потоков>
 Пример:
 
 bash
 ./Bold_cpp_project urls.txt ./downloads 4
-```
 Параметры
 #	Параметр	Описание
 1	urls.txt	Путь к файлу со списком URL (UTF-8, по одному на строку, CRLF или LF)
@@ -94,7 +91,6 @@ Bold_cpp_project/
 ├── include/              # Заголовочные файлы
 ├── libs/                 # Сторонние библиотеки
 ├── src/                  # Исходный код
-├── tests/                # Юнит-тесты [TODO, если есть]
 ├── CMakeLists.txt
 ├── .gitignore
 └── README.md
