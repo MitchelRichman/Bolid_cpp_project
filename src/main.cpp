@@ -1,4 +1,3 @@
-#include <chrono>
 #include <iostream>
 #include <string>
 #include "work_with_3strings.hpp"
@@ -7,17 +6,19 @@
 
 int main(int argc, char* argv[])
 {
-    const auto START_TIME = std::chrono::steady_clock::now();
+    
 
     
 
     lang_fix();
+    long long start = now_ms();
     if (argc != 4) {
     std::cerr << "usage: " << argv[0] << " <путь к файлу с ссылками> <путь к папке, в которую загружать> <кол-во файлов>\n";
               //<< "  example: " << argv[0] << " Bolid_cpp_project путь путь цифра\n";
     return 1;
     }else{
         std::cerr << "all good with arg" << " всё хорошо" << "\n";
+         print_elapsed_ms(start);
     }
 
 
@@ -25,12 +26,18 @@ int main(int argc, char* argv[])
     while(program_is_running)
     {    //std::cout << "Hello world!";
         work_with_3strings();
+        print_elapsed_ms(start);
         /*обработка 3 строк: Путь файла обрабатываемого, путь для сохранения,
         количество одновременно загружаемых файлов(параллельность реализовывается на мое усмотрение)
         
         Фактически, это основная часть программы, где потом дальше всё обрабатывается внутри файла
         */
-       
+        for(int i=1; i<100; i++)
+        {
+            print_elapsed_ms(start);
+        }
+        std::cout << "check"<<"\n";
+        print_elapsed_ms(start);
         //void log();
         /*вывод в консоль. Программа должна фиксировать в стандартный вывод следующие события: 
         запуска программы, входные параметры, начало загрузки файла, 
