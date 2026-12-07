@@ -1,5 +1,7 @@
+#include "work_with_3strings.hpp"
 #include <iostream>
 #include <string>
+
 void work_with_3strings()
 {
     // for(int i{0}; i<3; i++)

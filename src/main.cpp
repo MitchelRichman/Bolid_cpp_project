@@ -1,23 +1,17 @@
 #include <chrono>
-#include <thread>
 #include <iostream>
 #include <string>
 #include "work_with_3strings.hpp"
-
-#if defined(_WIN32)
-#include <Windows.h>
-#endif
+#include "lang_fix.hpp"
+#include "timer.hpp"
 
 int main(int argc, char* argv[])
 {
     const auto START_TIME = std::chrono::steady_clock::now();
 
-    #if defined(_WIN32)
-        SetConsoleOutputCP(CP_UTF8);//вывод консоли в utf8
-        SetConsoleCP(CP_UTF8);//ввод в utf8
-    #endif
+    
 
-
+    lang_fix();
     if (argc != 4) {
     std::cerr << "usage: " << argv[0] << " <путь к файлу с ссылками> <путь к папке, в которую загружать> <кол-во файлов>\n";
               //<< "  example: " << argv[0] << " Bolid_cpp_project путь путь цифра\n";
@@ -25,8 +19,9 @@ int main(int argc, char* argv[])
     }else{
         std::cerr << "all good with arg" << " всё хорошо" << "\n";
     }
-    bool program_is_running{1};
 
+
+    bool program_is_running{1};
     while(program_is_running)
     {    //std::cout << "Hello world!";
         work_with_3strings();
