@@ -38,6 +38,7 @@ bash
 mkdir build && cd build
 cmake -G "Visual Studio 17 2022" ..
 cmake --build . --config Release
+```
 ▶️ Запуск
 bash
 ./Bold_cpp_project <путь_к_файлу_с_URL> <путь_к_каталогу_сохранения> <число_потоков>
