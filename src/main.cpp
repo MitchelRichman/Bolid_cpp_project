@@ -17,14 +17,13 @@ int main(int argc, char* argv[])
         SetConsoleCP(CP_UTF8);//ввод в utf8
     #endif
 
-    setlocale(LC_ALL, "Ru");
 
     if (argc != 4) {
     std::cerr << "usage: " << argv[0] << " <путь к файлу с ссылками> <путь к папке, в которую загружать> <кол-во файлов>\n";
               //<< "  example: " << argv[0] << " Bolid_cpp_project путь путь цифра\n";
     return 1;
     }else{
-        std::cerr << "all good with arg" << "всё хорошо" << "\n";
+        std::cerr << "all good with arg" << " всё хорошо" << "\n";
     }
     bool program_is_running{1};
 

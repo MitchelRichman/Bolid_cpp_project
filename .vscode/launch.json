@@ -9,7 +9,7 @@
             //запустить программу и запуститься, в целом для запуска нужно, вар attach, чтоб присоед к др процессу
             "program": "${workspaceFolder}/build/Debug/Bolid_cpp_project.exe", //куда exe создавать, в add_executable там тоже название быть должно
             "args": [
-                "C:/Users/bagaev/Documents/Bagaev_proj/Bolid_cpp_project/links.txt",
+                "C:/Users/bagaev/Documents/Bagaev_proj/Bolid_cpp_project/links.txt",//"${workspaceFolder}/links.txt" - для абс путей
                 "C:/Users/bagaev/Documents/Bagaev_proj/Bolid_cpp_project/downloads",
                 "5"
             ],//аргументы сюда пихаются, можно будет сюда запихать для тестов потом то, что как раз нужно 3 строки в теории
