@@ -13,8 +13,6 @@
         gettimeofday(&tv,nullptr);
         return tv.tv_sec*1000LL+tv.tv_usec/1000;
     }
-
-
 #endif
 void print_elapsed_ms(long long start_time)
  {//elapsed - прошедшее 
