@@ -14,5 +14,6 @@ add_executable(Bolid_cpp_project
     src/timer.cpp
     src/log.cpp
     src/print.cpp
+    src/logger.cpp
 )
 target_include_directories(Bolid_cpp_project PUBLIC include)

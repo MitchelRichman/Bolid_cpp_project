@@ -7,6 +7,10 @@ void log(long long start)
 {
     print_ms_now(start);
 }
+void log(long long& start)
+{
+    print_ms_now(start);
+}
 void log(long long start, bool b)
 {
     if(b)
