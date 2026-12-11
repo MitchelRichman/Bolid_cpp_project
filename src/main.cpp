@@ -3,6 +3,7 @@
 #include "work_with_3strings.hpp"
 #include "lang_fix.hpp"
 #include "timer.hpp"
+#include "log.hpp"
 
 int main(int argc, char* argv[])
 {
@@ -38,7 +39,7 @@ int main(int argc, char* argv[])
         }
         std::cout << "check"<<"\n";
         print_elapsed_ms(start);
-        //void log();
+        log(start);
         /*вывод в консоль. Программа должна фиксировать в стандартный вывод следующие события: 
         запуска программы, входные параметры, начало загрузки файла, 
         окончание загрузки файла, ответ от сервера с 
