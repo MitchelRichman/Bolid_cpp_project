@@ -12,5 +12,6 @@ add_executable(Bolid_cpp_project
     src/work_with_3strings.cpp
     src/lang_fix.cpp
     src/timer.cpp
+    src/log.cpp
 )
 target_include_directories(Bolid_cpp_project PUBLIC include)

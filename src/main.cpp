@@ -25,9 +25,10 @@ int main(int argc, char* argv[])
 
     bool program_is_running{1};
     while(program_is_running)
-    {    //std::cout << "Hello world!";
+    {    
+        log(start, program_is_running);
         work_with_3strings();
-        print_elapsed_ms(start);
+        
         /*обработка 3 строк: Путь файла обрабатываемого, путь для сохранения,
         количество одновременно загружаемых файлов(параллельность реализовывается на мое усмотрение)
         
