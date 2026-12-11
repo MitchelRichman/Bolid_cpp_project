@@ -32,3 +32,12 @@ logger::~logger()
     }
 }
 
+
+void logger::log(log_level level, const std::string& message)
+{
+    std::time_t now = std::time(0);
+    std::tm* timeinfo = std::localtime(&now);
+    char timestep[32];
+    std::strftime(timestep, sizeof(timestep), "%Y-%m-%d %H:%M:%S", timeinfo);
+    
+}
