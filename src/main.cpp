@@ -19,7 +19,7 @@ int main(int argc, char* argv[])
     return 1;
     }else{
         std::cerr << "all good with arg" << " всё хорошо" << "\n";
-         print_elapsed_ms(start);
+        print_ms_now(start);
     }
 
 
@@ -36,10 +36,10 @@ int main(int argc, char* argv[])
         */
         for(int i=1; i<100; i++)
         {
-            print_elapsed_ms(start);
+            print_ms_now(start);
         }
         std::cout << "check"<<"\n";
-        print_elapsed_ms(start);
+        print_ms_now(start);
         log(start);
         /*вывод в консоль. Программа должна фиксировать в стандартный вывод следующие события: 
         запуска программы, входные параметры, начало загрузки файла, 
@@ -56,6 +56,7 @@ int main(int argc, char* argv[])
         из хорошего, это будет не жесткое выключение, без ошибок всяких*/
         //условие выхода из программы, program_is_running = 0;
         program_is_running = 0;
+        log(start, program_is_running);
     }   
         
     return 0;

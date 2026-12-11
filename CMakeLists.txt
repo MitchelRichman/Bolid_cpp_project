@@ -13,5 +13,6 @@ add_executable(Bolid_cpp_project
     src/lang_fix.cpp
     src/timer.cpp
     src/log.cpp
+    src/print.cpp
 )
 target_include_directories(Bolid_cpp_project PUBLIC include)

@@ -5,13 +5,17 @@
 
 void log(long long start)
 {
-    print_elapsed_ms(start);
+    print_ms_now(start);
 }
 void log(long long start, bool b)
 {
-    if(b==1)
+    if(b)
     {
         std::cout << "Program is running" << "\n";
     }
-    print_elapsed_ms(start);
+    else
+    {
+        std::cout << "Program is end" << "\n";
+    }
+    print_ms_now(start);
 }
