@@ -1,5 +1,5 @@
-#ifndef UPTIME_H
-#define UPTIME_H
+#ifndef UPTIME_HPP
+#define UPTIME_HPP
 
 void seconds();
 
@@ -17,4 +17,4 @@ void seconds();
 
 
 
-#endif // UPTIME_H
+#endif // UPTIME_HPP

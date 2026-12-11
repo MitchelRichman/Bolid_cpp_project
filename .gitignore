@@ -28,7 +28,7 @@ $RECYCLE.BIN/
 *~
 
 # temporary files which can be created if a process still has a handle open of a deleted file
-.fuse_hidden*
+.fuse_HPPidden*
 
 # KDE directory preferences
 .directory
@@ -201,7 +201,7 @@ ucli.key
 
 # When the design is elaborated for DirectC, the following file is created
 # with declarations for C/C++ functions.
-vc_hdrs.h
+vc_HPPdrs.h
 
 ##### SVN
 .svn/
@@ -631,7 +631,7 @@ StyleCopReport.xml
 # Files built by Visual Studio
 *_i.c
 *_p.c
-*_h.h
+*_HPP.h
 *.ilk
 *.meta
 *.obj
