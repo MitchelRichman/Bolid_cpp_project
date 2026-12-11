@@ -3,7 +3,7 @@
 #include <string>
 #include <fstream>
 
-enum LogLevel {
+enum log_level {
     DEBUG,
     INFO,
     WARNING,
@@ -11,16 +11,16 @@ enum LogLevel {
     CRITICAL
 };
 
-class Logger
+class logger
 {
     public:
-        Logger(const std::string& filename);
-        ~Logger();
-        void log(LogLevel level, const std::string& message);
+        logger(const std::string& filename);
+        ~logger();
+        void log(log_level level, const std::string& message);
 
     private:
-        std::ofstream logFile;
-        std::string LevelToString(LogLevel level);    
+        std::ofstream log_file;
+        std::string level_to_String(log_level level);    
 };
 
 
