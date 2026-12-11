@@ -4,7 +4,7 @@
 #include "lang_fix.hpp"
 #include "timer.hpp"
 #include "log.hpp"
-
+#include "logger.hpp"
 int main(int argc, char* argv[])
 {
     
@@ -41,6 +41,8 @@ int main(int argc, char* argv[])
         std::cout << "check"<<"\n";
         print_ms_now(start);
         log(start);
+        logger logger ("logfile.txt");
+        logger.log(INFO, "Program is running");
         /*вывод в консоль. Программа должна фиксировать в стандартный вывод следующие события: 
         запуска программы, входные параметры, начало загрузки файла, 
         окончание загрузки файла, ответ от сервера с 

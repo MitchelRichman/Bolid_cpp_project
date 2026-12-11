@@ -3,6 +3,7 @@
 #include <string>
 #include <fstream>
 
+
 enum log_level {
     DEBUG,
     INFO,
@@ -14,9 +15,9 @@ enum log_level {
 class logger
 {
     public:
-        logger(const std::string& filename);
+        logger(std::string_view filename);
         ~logger();
-        void log(log_level level, const std::string& message);
+        void log(log_level level, std::string_view message);
 
     private:
         std::ofstream log_file;
