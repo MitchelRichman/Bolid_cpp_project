@@ -96,7 +96,7 @@ Bold_cpp_project/
 └── README.md
 
 Using OpenSSL
-
+from: "https://itshaman.ru/articles/6302/dva-metoda-ustanovki-openssl-v-windows-11-10?ysclid=mxoportghl911125667"
 Шаг 1: Установка необходимых зависимостей
 Установите Visual Studio (с инструментами сборки на языке C): Загрузите с сайта https://visualstudio.microsoft.com/. Во время установки выберите Разработка настольных систем на C.
 Установите Perl: Загрузите с http://strawberryperl.com/. или используйте команду Winget:
