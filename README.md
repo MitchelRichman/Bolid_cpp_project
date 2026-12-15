@@ -94,3 +94,27 @@ Bold_cpp_project/
 ├── CMakeLists.txt
 ├── .gitignore
 └── README.md
+
+Using OpenSSL
+
+Шаг 1: Установка необходимых зависимостей
+Установите Visual Studio (с инструментами сборки на языке C): Загрузите с сайта https://visualstudio.microsoft.com/. Во время установки выберите Разработка настольных систем на C.
+Установите Perl: Загрузите с http://strawberryperl.com/. или используйте команду Winget:
+winget install StrawberryPerl.StrawberryPerl
+Установите NASM (Netwide Assembler), скачав установку https://www.nasm.us/. с официального сайта или непосредственно воспользовавшись приведенной командой.
+wignet install NASM.NASM
+Установите git для клонирования исходного кода из репозитория OpenSSL:
+winget install Git.Git
+Шаг 2: Загрузите исходный код OpenSSL
+Откройте Командную строку и перейдите в нужную вам папку или на корневой диск, используя:
+cd\
+Клонируйте репозиторий OpenSSL:
+git clone https://github.com/openssl/openssl.git
+cd openssl
+Шаг 3: Сборка OpenSSL
+Настройте OpenSSL:
+perl Configure VC-WIN64A
+Сборка OpenSSL:
+nmake
+Установите OpenSSL:
+nmake install

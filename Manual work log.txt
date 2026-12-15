@@ -72,3 +72,12 @@ Hello world выведен
 p7 звучит как лучший вариант из всех рассмотренных библиотек https://habr.com/ru/articles/313686/?ysclid=mxobf297ie690942936
 Из-за наличия реализации асинхронности, поддержки utf 8 16 32 для винды и линукса
 Возможно стоит подумать о переносе всего проекта в utf 16 для лучшей работы, но не уверен
+Начинаем читать про http запросы и прочее
+OpenSSL используем
+Asio?
+https://habr.com/ru/articles/277935/?ysclid=mxoonltglp108699853 - так себе гайд
+Очень много информации по поводу OpenSSL и ее установки
+Где то прям у кого то жутчайшие проблемы описаны
+PERL и NASM - мой выбор пока что для установки
+https://itshaman.ru/articles/6302/dva-metoda-ustanovki-openssl-v-windows-11-10?ysclid=mxoportghl911125667
+wignet install NASM.NASM - ошибка, winget
