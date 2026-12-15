@@ -34,14 +34,10 @@ int main(int argc, char* argv[])
         
         Фактически, это основная часть программы, где потом дальше всё обрабатывается внутри файла
         */
-        for(int i{0}; i<100;i++)
-        {
-            log(g_start_ms);
-
-        }
+        
         std::cout << "check"<<"\n";
-        print_ms_now(g_start_ms);
-        log(g_start_ms);
+        //print_ms_now(g_start_ms);
+        //log(g_start_ms);
         logger logger ("logfile.txt");
         logger.log(INFO, "Program is running");
         /*вывод в консоль. Программа должна фиксировать в стандартный вывод следующие события: 
@@ -51,7 +47,10 @@ int main(int argc, char* argv[])
         
         Возможно придется функцию логов писать внутри других функций с вызовом во время выполнения тех функций,
         иначе прибегать к паралеллизму, std::threads использовать*/
-
+        for(int i{0};i<100; i++)
+        {
+            logger.log(INFO, "For is running");
+        }
 
         //bool when_program_is_not_running(bool program_is_running);
         /*либо сигнал, либл std::threads, либо же для выхода в конце логики функций имеем возможность
@@ -59,7 +58,8 @@ int main(int argc, char* argv[])
         из хорошего, это будет не жесткое выключение, без ошибок всяких*/
         //условие выхода из программы, program_is_running = 0;
         program_is_running = 0;
-        log(g_start_ms, program_is_running);
+        //log(g_start_ms, program_is_running);
+        logger.log(INFO, "Program is ending");
     }   
         
     return 0;

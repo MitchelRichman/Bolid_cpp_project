@@ -26,15 +26,18 @@ logger::~logger()
 
 void logger::log(log_level level, std::string_view message)
 {
-    std::time_t now = std::time(nullptr);
-    std::tm* timeinfo = std::localtime(&now);
-    char timestamp[32];
-    std::strftime(timestamp, sizeof(timestamp), "%Y-%m-%d %H:%M:%S", timeinfo);
+    // std::time_t now = std::time(nullptr);
+    // std::tm* timeinfo = std::localtime(&now);
+    // char timestamp[32];
+    // std::strftime(timestamp, sizeof(timestamp), "%Y-%m-%d %H:%M:%S", timeinfo);
 
     std::ostringstream log_entry;
-    log_entry << "[" << timestamp << "]"<< level_to_String(level)<< ": "<< message << "\n";
+    log_entry << "[" << ret_sec_now(g_start_ms) <<
+        " sec "<<ret_ms_now(g_start_ms) << "ms" << "]"
+        << level_to_String(level)<< ": "<< message << "\n";
+    //log_entry << "[" << timestamp << "]"<< level_to_String(level)<< ": "<< message << "\n";
     std::cout << log_entry.str();
-    print_ms_now(g_start_ms);
+    
     if(log_file.is_open()){
         log_file << log_entry.str();
         log_file.flush();
