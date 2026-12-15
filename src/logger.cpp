@@ -6,6 +6,9 @@
 #include <string_view> 
 #include <fstream>
 
+#include "timer.hpp"
+#include "log.hpp"
+
 logger::logger(std::string_view filename)
 {
     log_file.open(filename.data(), std::ios::app);  //append 
@@ -31,7 +34,7 @@ void logger::log(log_level level, std::string_view message)
     std::ostringstream log_entry;
     log_entry << "[" << timestamp << "]"<< level_to_String(level)<< ": "<< message << "\n";
     std::cout << log_entry.str();
-    
+    print_ms_now(g_start_ms);
     if(log_file.is_open()){
         log_file << log_entry.str();
         log_file.flush();

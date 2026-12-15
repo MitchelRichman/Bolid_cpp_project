@@ -7,26 +7,26 @@
 #include "logger.hpp"
 int main(int argc, char* argv[])
 {
-    
+    g_start_ms = now_ms();
 
     
 
     lang_fix();
-    long long start = now_ms();
+    
     if (argc != 4) {
     std::cerr << "usage: " << argv[0] << " <путь к файлу с ссылками> <путь к папке, в которую загружать> <кол-во файлов>\n";
               //<< "  example: " << argv[0] << " Bolid_cpp_project путь путь цифра\n";
     return 1;
     }else{
         std::cerr << "all good with arg" << " всё хорошо" << "\n";
-        print_ms_now(start);
+        print_ms_now(g_start_ms);
     }
 
 
     bool program_is_running{1};
     while(program_is_running)
     {    
-        log(start, program_is_running);
+        log(g_start_ms, program_is_running);
         work_with_3strings();
         
         /*обработка 3 строк: Путь файла обрабатываемого, путь для сохранения,
@@ -34,13 +34,14 @@ int main(int argc, char* argv[])
         
         Фактически, это основная часть программы, где потом дальше всё обрабатывается внутри файла
         */
-        for(int i=1; i<100; i++)
+        for(int i{0}; i<100;i++)
         {
-            print_ms_now(start);
+            log(g_start_ms);
+
         }
         std::cout << "check"<<"\n";
-        print_ms_now(start);
-        log(start);
+        print_ms_now(g_start_ms);
+        log(g_start_ms);
         logger logger ("logfile.txt");
         logger.log(INFO, "Program is running");
         /*вывод в консоль. Программа должна фиксировать в стандартный вывод следующие события: 
@@ -58,7 +59,7 @@ int main(int argc, char* argv[])
         из хорошего, это будет не жесткое выключение, без ошибок всяких*/
         //условие выхода из программы, program_is_running = 0;
         program_is_running = 0;
-        log(start, program_is_running);
+        log(g_start_ms, program_is_running);
     }   
         
     return 0;

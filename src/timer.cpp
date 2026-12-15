@@ -7,11 +7,16 @@
         return GetTickCount64();
     }
 #else
-    #include <sys/time.h>
+    #include <time.h>
     long long now_ms(){
-        struct timeval tv;
-        gettimeofday(&tv,nullptr);
-        return tv.tv_sec*1000LL+tv.tv_usec/1000;
+        struct timespec ts;
+        if(clock_gettime(CLOCK_MONOTONIC, &ts) != 0)
+        {
+            std::cerr << "CRITICAL with time.h adress or some like this" << "\n";
+            return -1;
+        }
+        
+        return (long long)ts.tv_sec*1000+ts.tv_nsec/1000000;
     }
 #endif
 void print_ms_now(long long start_time)
@@ -40,3 +45,5 @@ long long ret_sec_ms_now(long long start_time, long long& r_sec, long long& r_ms
     double msec = elapsed_ms % 1000;
     return msec;
 }
+
+long long g_start_ms=0;
