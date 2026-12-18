@@ -81,3 +81,5 @@ https://habr.com/ru/articles/277935/?ysclid=mxoonltglp108699853 - так себ�
 PERL и NASM - мой выбор пока что для установки
 https://itshaman.ru/articles/6302/dva-metoda-ustanovki-openssl-v-windows-11-10?ysclid=mxoportghl911125667
 wignet install NASM.NASM - ошибка, winget
+Secure Socket Layer 
+"Сетевая поддержка Boost Asio"https://habr.com/ru/companies/piter/articles/650945/?ysclid=mxszifs2yy209119095

@@ -19,7 +19,13 @@ add_executable(Bolid_cpp_project
 
 set(OPENSSL_ROOT_DIR "C:/Program Files/OpenSSL")
 find_package(OpenSSL REQUIRED)
-target_link_libraries(Bolid_cpp_project PRIVATE OpenSSL::SSL OpenSSL::Crypto)
+target_link_libraries(Bolid_cpp_project 
+    PRIVATE 
+        OpenSSL::SSL 
+        OpenSSL::Crypto
+        # Boost::system 
+        pthread
+)
 add_custom_command(TARGET Bolid_cpp_project POST_BUILD
     COMMAND ${CMAKE_COMMAND} -E copy_if_different
         "${OPENSSL_ROOT_DIR}/bin/libcrypto-4-x64.dll"
