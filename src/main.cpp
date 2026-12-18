@@ -5,6 +5,7 @@
 #include "timer.hpp"
 #include "log.hpp"
 #include "logger.hpp"
+#include <openssl/ssl.h>
 int main(int argc, char* argv[])
 {
     g_start_ms = now_ms();
@@ -51,12 +52,13 @@ int main(int argc, char* argv[])
         {
             logger.log(INFO, "For is running");
         }
-
+        
         //bool when_program_is_not_running(bool program_is_running);
         /*либо сигнал, либл std::threads, либо же для выхода в конце логики функций имеем возможность
         запустить эту функцию и она поменяет сразу значение для выхода из программы
         из хорошего, это будет не жесткое выключение, без ошибок всяких*/
         //условие выхода из программы, program_is_running = 0;
+        std::cerr << SSLeay_version(SSLEAY_VERSION) << "\n";
         program_is_running = 0;
         //log(g_start_ms, program_is_running);
         logger.log(INFO, "Program is ending");
@@ -64,3 +66,12 @@ int main(int argc, char* argv[])
         
     return 0;
 }
+// #include <openssl/ssl.h>
+// #include <iostream>
+
+// int main() {
+//     std::cerr << "[start]\n";
+//     std::cerr << SSLeay_version(SSLEAY_VERSION) << "\n";
+//     std::cerr << "[end]\n";
+//     return 0;
+// }

@@ -22,27 +22,27 @@
 void print_ms_now(long long start_time)
  {
     long long elapsed_ms = now_ms()-start_time;
-    double sec = elapsed_ms / 1000;
-    double msec = elapsed_ms % 1000;
+    long long sec = elapsed_ms / 1000;
+    long long msec = elapsed_ms % 1000;
     std::cout << "[Timer] Прошло: " << sec << " sec: " << msec <<" mc\n";
 }
 long long ret_ms_now(long long start_time) 
 {
     long long elapsed_ms = now_ms()-start_time;
-    double msec = elapsed_ms%1000;
+    long long msec = elapsed_ms%1000;
     return msec;
 }
 long long ret_sec_now(long long start_time) 
 {
     long long elapsed_ms = now_ms()-start_time;
-    double sec = elapsed_ms/1000;
+    long long sec = elapsed_ms/1000;
     return sec;
 }
 long long ret_sec_ms_now(long long start_time, long long& r_sec, long long& r_msec) //for using this we need 3 var 
 {//r - referense
     long long elapsed_ms = now_ms()-start_time;
-    double sec = elapsed_ms / 1000;
-    double msec = elapsed_ms % 1000;
+    long long sec = elapsed_ms / 1000;
+    long long msec = elapsed_ms % 1000;
     return msec;
 }
 

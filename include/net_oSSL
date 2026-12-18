@@ -1,0 +1,5 @@
+
+#ifndef PRINT_VERSION_OPENSSL_HPP
+#define PRINT_VERSION_OPENSSL_HPP
+void print_version_openSSL();
+#endif // PRINT_VERSION_OPENSSL_HPP

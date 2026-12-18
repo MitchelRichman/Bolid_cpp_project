@@ -5,7 +5,10 @@
             "includePath": [
                 "${workspaceFolder}",
                 "${workspaceFolder}/include",
-                "${workspaceFolder}/**"
+                "${workspaceFolder}/**",
+                "C:/Program Files/OpenSSL/include/openssl",
+                "C:/Program Files/OpenSSL/include",
+                "C:/Program Files/OpenSSL/bin"
             ],
             "defines": [
                 "_DEBUG",
