@@ -94,7 +94,7 @@ Bold_cpp_project/
 ├── CMakeLists.txt
 ├── .gitignore
 └── README.md
-
+```
 Using OpenSSL
 from: "https://itshaman.ru/articles/6302/dva-metoda-ustanovki-openssl-v-windows-11-10?ysclid=mxoportghl911125667"
 Шаг 1: Установка необходимых зависимостей
