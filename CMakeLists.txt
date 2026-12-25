@@ -17,18 +17,22 @@ add_executable(Bolid_cpp_project
     src/logger.cpp
 )
 
+find_package(Threads REQUIRED)
 set(OPENSSL_ROOT_DIR "C:/Program Files/OpenSSL")
 find_package(OpenSSL REQUIRED)
+message(STATUS "OpenSSL include: ${OPENSSL_INCLUDE_DIR}")
+message(STATUS "OpenSSL libs: ${OPENSSL_LIBRARIES}")
+message(STATUS "OpenSSL crypto: ${OPENSSL_CRYPTO_LIBRARIES}")
 target_link_libraries(Bolid_cpp_project 
     PRIVATE 
         OpenSSL::SSL 
         OpenSSL::Crypto
         # Boost::system 
-        pthread
+        
 )
 add_custom_command(TARGET Bolid_cpp_project POST_BUILD
     COMMAND ${CMAKE_COMMAND} -E copy_if_different
         "${OPENSSL_ROOT_DIR}/bin/libcrypto-4-x64.dll"
         "${OPENSSL_ROOT_DIR}/bin/libssl-4-x64.dll"
         "$<TARGET_FILE_DIR:Bolid_cpp_project>")
-target_include_directories(Bolid_cpp_project PUBLIC include)
+target_include_directories(Bolid_cpp_project PRIVATE include)
