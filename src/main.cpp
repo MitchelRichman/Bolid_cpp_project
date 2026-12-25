@@ -6,9 +6,11 @@
 #include "log.hpp"
 #include "logger.hpp"
 #include <openssl/ssl.h>
+
 int main(int argc, char* argv[])
 {
-    g_start_ms = now_ms();
+    logger logger ("logfile.txt");
+    
 
     
 
@@ -20,14 +22,14 @@ int main(int argc, char* argv[])
     return 1;
     }else{
         std::cerr << "all good with arg" << " всё хорошо" << "\n";
-        print_ms_now(g_start_ms);
+        print_ms_now(logger.get_start_ms());
     }
 
-
+    
     bool program_is_running{1};
     while(program_is_running)
     {    
-        log(g_start_ms, program_is_running);
+        log(logger.get_start_ms(), program_is_running);
         work_with_3strings();
         
         /*обработка 3 строк: Путь файла обрабатываемого, путь для сохранения,
@@ -39,7 +41,7 @@ int main(int argc, char* argv[])
         std::cout << "check"<<"\n";
         //print_ms_now(g_start_ms);
         //log(g_start_ms);
-        logger logger ("logfile.txt");
+        
         logger.log(INFO, "Program is running");
         /*вывод в консоль. Программа должна фиксировать в стандартный вывод следующие события: 
         запуска программы, входные параметры, начало загрузки файла, 

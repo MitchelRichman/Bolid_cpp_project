@@ -11,6 +11,7 @@
 
 logger::logger(std::string_view filename)
 {
+    g_start_ms = now_ms();
     log_file.open(filename.data(), std::ios::app);  //append 
     if(!log_file.is_open()){
         std::cerr << "Ошибка: не удалось открыть файл логов" << "\n";
@@ -22,6 +23,10 @@ logger::~logger()
     {
         log_file.close();
     }
+}
+long long logger::get_start_ms()
+{
+    return g_start_ms;
 }
 
 void logger::log(log_level level, std::string_view message)

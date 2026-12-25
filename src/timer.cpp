@@ -46,4 +46,3 @@ long long ret_sec_ms_now(long long start_time, long long& r_sec, long long& r_ms
     return msec;
 }
 
-long long g_start_ms=0;
